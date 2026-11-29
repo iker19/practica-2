@@ -1,0 +1,604 @@
+fileFormatVersion: 2
+guid: f1b99782b714bf84f984aa4befeb9182
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2965393001259691005
+    second: Warning_0
+  - first:
+      213: -6164229943738199763
+    second: Warning_1
+  - first:
+      213: 3993272826795311914
+    second: Warning_2
+  - first:
+      213: 4725011352884109161
+    second: Warning_3
+  - first:
+      213: 738095869201933178
+    second: Warning_4
+  - first:
+      213: 5972417410165018177
+    second: Warning_5
+  - first:
+      213: -7681209084037160064
+    second: Warning_6
+  - first:
+      213: -1753485842971404983
+    second: Warning_7
+  - first:
+      213: -3866906117905393612
+    second: Warning_8
+  - first:
+      213: 8741808113706209955
+    second: Warning_9
+  - first:
+      213: 1612392158813233989
+    second: Warning_10
+  - first:
+      213: 7100778416399614147
+    second: Warning_11
+  - first:
+      213: 2394097900638435549
+    second: Warning_12
+  - first:
+      213: -4510957554229337415
+    second: Warning_13
+  - first:
+      213: -1937356115956772662
+    second: Warning_14
+  - first:
+      213: 7632239103887618510
+    second: Warning_15
+  - first:
+      213: -5005811826600997019
+    second: Warning_16
+  - first:
+      213: -2661633085831248722
+    second: Warning_17
+  - first:
+      213: 4165110305033745926
+    second: Warning_18
+  - first:
+      213: -1800045448553157586
+    second: Warning_19
+  - first:
+      213: 1348124092926382185
+    second: Warning_20
+  - first:
+      213: 3015436271072934169
+    second: Warning_21
+  - first:
+      213: -5430404026256959626
+    second: Warning_22
+  - first:
+      213: -4624838606796042072
+    second: Warning_23
+  - first:
+      213: -4446128838106819853
+    second: Warning_24
+  - first:
+      213: 9106399277058050236
+    second: Warning_25
+  - first:
+      213: 7227950552882984492
+    second: Warning_26
+  - first:
+      213: 2339639364771912927
+    second: Warning_27
+  - first:
+      213: 7194940191261387562
+    second: Warning_28
+  - first:
+      213: -7944699533485936937
+    second: Warning_29
+  - first:
+      213: -7733156388441212416
+    second: Warning_30
+  - first:
+      213: -2458988767572218763
+    second: Warning_31
+  - first:
+      213: 4005164207003532790
+    second: Warning_32
+  - first:
+      213: 5241030904199579860
+    second: Warning_33
+  - first:
+      213: -3425889267566932040
+    second: Warning_34
+  - first:
+      213: 9107039870224564675
+    second: Warning_35
+  - first:
+      213: -8830971869011869892
+    second: Warning_36
+  - first:
+      213: 599002036565817654
+    second: Warning_37
+  - first:
+      213: 8198317541999576557
+    second: Warning_38
+  - first:
+      213: -6160364779500076813
+    second: Warning_39
+  - first:
+      213: 8679535196298335379
+    second: Warning_40
+  - first:
+      213: 4091854102985561077
+    second: Warning_41
+  - first:
+      213: -5421017945524864043
+    second: Warning_42
+  - first:
+      213: -871093113459937487
+    second: Warning_43
+  - first:
+      213: 5316045740159280596
+    second: Warning_44
+  - first:
+      213: 5352480198634755545
+    second: Warning_45
+  - first:
+      213: 6314897203528346494
+    second: Warning_46
+  - first:
+      213: -4417576064316696739
+    second: Warning_47
+  - first:
+      213: -4434069300811863955
+    second: Warning_48
+  - first:
+      213: -234119804560194127
+    second: Warning_49
+  - first:
+      213: -8537635347879295886
+    second: Warning_50
+  - first:
+      213: -8930663095166367937
+    second: Warning_51
+  - first:
+      213: 581992448792130776
+    second: Warning_52
+  - first:
+      213: -6902567088076292296
+    second: Warning_53
+  - first:
+      213: 1281826439520757166
+    second: Warning_54
+  - first:
+      213: 5595642547294845570
+    second: Warning_55
+  - first:
+      213: 5957678979864645359
+    second: Warning_56
+  - first:
+      213: -8243251649448142106
+    second: Warning_57
+  - first:
+      213: 8360408868389557050
+    second: Warning_58
+  - first:
+      213: -2662445165410585959
+    second: Warning_59
+  - first:
+      213: 1259421655293140581
+    second: Warning_60
+  - first:
+      213: 3799133914424068786
+    second: Warning_61
+  - first:
+      213: 71584030040596736
+    second: Warning_62
+  - first:
+      213: 1240256669576113525
+    second: Warning_63
+  - first:
+      213: -9115637381066664087
+    second: Warning_64
+  - first:
+      213: -8650941847521238420
+    second: Warning_65
+  - first:
+      213: -1535699850705151022
+    second: Warning_66
+  - first:
+      213: -3648028031292476827
+    second: Warning_67
+  - first:
+      213: 5044221195543602955
+    second: Warning_68
+  - first:
+      213: -1978343098728829109
+    second: Warning_69
+  - first:
+      213: 1946913739370424830
+    second: Warning_70
+  - first:
+      213: 5156708192261605946
+    second: Warning_71
+  - first:
+      213: 9003589123995292831
+    second: Warning_72
+  - first:
+      213: -7636007476518601209
+    second: Warning_73
+  - first:
+      213: 7159610108104026159
+    second: Warning_74
+  - first:
+      213: 5852710886974925689
+    second: Warning_75
+  - first:
+      213: 1235463338539893404
+    second: Warning_76
+  - first:
+      213: -7790911322554896270
+    second: Warning_77
+  - first:
+      213: 5970466463604845102
+    second: Warning_78
+  - first:
+      213: 6385964602375665884
+    second: Warning_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Warning_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4000
+        width: 2000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3049c74d6cec8d6d0800000000000000
+      internalID: -2965393001259691005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warning_1
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 4000
+        width: 2000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2198a19681447aa0800000000000000
+      internalID: -6164229943738199763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warning_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3000
+        width: 2000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a23ca5c8a74fa6730800000000000000
+      internalID: 3993272826795311914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warning_3
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 3000
+        width: 2000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f58509acc929140800000000000000
+      internalID: 4725011352884109161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warning_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2000
+        width: 2000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73e6fd484e3e3a00800000000000000
+      internalID: 738095869201933178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warning_5
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 2000
+        width: 2000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e8e37cdf942e250800000000000000
+      internalID: 5972417410165018177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warning_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1000
+        width: 2000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 083267ce80dd66590800000000000000
+      internalID: -7681209084037160064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warning_7
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1000
+        width: 2000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 945530b8aed5aa7e0800000000000000
+      internalID: -1753485842971404983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warning_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438d67e9f5df55ac0800000000000000
+      internalID: -3866906117905393612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warning_9
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 0
+        width: 2000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a21610d924215970800000000000000
+      internalID: 8741808113706209955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 818056d34301378479ce6b666978c7bc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":2.0,"y":5.0},"gridSpriteSize":{"x":2000.0,"y":1000.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Warning_0: -2965393001259691005
+      Warning_1: -6164229943738199763
+      Warning_2: 3993272826795311914
+      Warning_3: 4725011352884109161
+      Warning_4: 738095869201933178
+      Warning_5: 5972417410165018177
+      Warning_6: -7681209084037160064
+      Warning_7: -1753485842971404983
+      Warning_8: -3866906117905393612
+      Warning_9: 8741808113706209955
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
