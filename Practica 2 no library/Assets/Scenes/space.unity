@@ -9138,11 +9138,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 07e268ed8fb62e34ab712eb88e2e0066, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::bosstrigger
-  text: Parece que algo grande se acerca
+  text: "\xA1Siento una enorme cantidad de energ\xEDa acerc\xE1ndose!"
   warning: {fileID: 1008066633}
   dialogue: {fileID: 1631885732}
   stopcamera: 1
   manager: {fileID: 448724398}
+  camara: {fileID: 0}
 --- !u!4 &576102238 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3687646370954445497, guid: a448dd7dfe5d39b41b61fcb923e2bb9d, type: 3}
@@ -28713,7 +28714,7 @@ Transform:
   m_GameObject: {fileID: 1763207448}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 187.1, y: -55.8, z: -10}
+  m_LocalPosition: {x: -6, y: -55.8, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -28784,6 +28785,7 @@ MonoBehaviour:
   fondo: {fileID: 1847433400}
   followplayer: 0
   ofsety: 0
+  zoom: 0
 --- !u!1001 &1765435164
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -33204,7 +33206,7 @@ Transform:
   m_GameObject: {fileID: 1995179684}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 185.5, y: -55.92, z: -1}
+  m_LocalPosition: {x: -7.7, y: -55.92, z: -1}
   m_LocalScale: {x: 1.3562657, y: 1.3562657, z: 1.3562657}
   m_ConstrainProportionsScale: 0
   m_Children:

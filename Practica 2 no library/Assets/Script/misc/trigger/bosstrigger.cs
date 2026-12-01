@@ -7,6 +7,7 @@ public class bosstrigger : MonoBehaviour
     [SerializeField] private DialogueManager dialogue;
     [SerializeField] private bool stopcamera = true;
     [SerializeField] private GameManager manager;
+    [SerializeField] private CameraManager camara = null;
     private bool waitingText = false;
     private float time = 0;
 
@@ -14,7 +15,12 @@ public class bosstrigger : MonoBehaviour
     {
         
         if (collision.gameObject.CompareTag("MainCamera"))
-        {
+
+        {   Destroy(GetComponent<SpriteRenderer>());
+            if (camara!=null)
+            {
+                camara.setzoom(true);
+            }
             manager.playText(text,false,stopcamera);
             waitingText = true;
             

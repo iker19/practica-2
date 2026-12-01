@@ -6,7 +6,8 @@ public class CameraManager : MonoBehaviour
     [SerializeField] float speed;
     [SerializeField] fondo fondo;
     [SerializeField] bool followplayer;
-    [SerializeField] int ofsety;
+    [SerializeField] float ofsety;
+    [SerializeField] bool zoom =false;
     private GameObject player;
     private bool stoped;
     public void stop()
@@ -19,14 +20,40 @@ public class CameraManager : MonoBehaviour
         fondo.move();
         stoped=false;
     }
+    public void setzoom(bool newzoom)
+    {
+        zoom = newzoom;
+    }
+    public void zoomout(bool status)
+    {
+        if (status&&GetComponent<Camera>().orthographicSize<7)
+        {
+            
+            GetComponent<Camera>().orthographicSize+= 5*Time.deltaTime;
+            fondo.transform.localScale=new Vector3(1.523312f,1.523312f,1.523312f);
+        }
+        else if(!status&&GetComponent<Camera>().orthographicSize>5)
+        {
+            GetComponent<Camera>().orthographicSize-= 5*Time.deltaTime;
+            fondo.transform.localScale=new Vector3(1.1556f,1.1556f,1.1556f);
+        }
+        if (status&&ofsety<3)
+        {
+            ofsety+= 10*Time.deltaTime;
+        }
+        else if(!status&&ofsety>0)
+        {
+            ofsety-= 10*Time.deltaTime;
+        }
+        
+    }
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         player = GameObject.FindGameObjectsWithTag("Player")[0];
         stoped=false;
     }
-    public void resetFondo()
-    {
+    public void resetFondo(){
         fondo.transform.localPosition = new Vector3(2,0,30);
     }
 
@@ -35,6 +62,10 @@ public class CameraManager : MonoBehaviour
     {
         if (!stoped&&followplayer)
         {
+            if (zoom)
+            {
+                
+            }
             Vector3 playerpoint = new Vector3(player.transform.position.x,player.transform.position.y+ofsety, transform.position.z);
             transform.position = playerpoint;
             
@@ -42,6 +73,15 @@ public class CameraManager : MonoBehaviour
         if (!stoped&&!followplayer)
         {
             transform.Translate(Vector2.right*Time.deltaTime*speed);
+        }
+        if (zoom)
+        {
+            
+            zoomout(true);
+        }
+        else
+        {
+            zoomout(false);
         }
     }
 }

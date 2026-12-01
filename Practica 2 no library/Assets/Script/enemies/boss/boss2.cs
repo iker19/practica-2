@@ -92,29 +92,45 @@ public class boss : MonoBehaviour
         int shootmode = 0;
         if (hp<maxhp/2)
         {
+            if (attackvariationhead > 1)
+            {
+                attackvariationhead = 0;
+            }
+        }
+        else
+        {
             if (attackvariationhead > 3)
             {
                 attackvariationhead = 0;
             }
         }
+        if (hp<maxhp/2)
+        {
+            if (attackvariationhead == 1)
+            {
+                modeattack = false;
+                spriteattack = attacksprite1[1];
+            }
+            else
+            {
+                modeattack = true;
+                spriteattack = attacksprite1[0];
+            } 
+        }
         else
         {
-            if (attackvariationhead > 4)
+           if (attackvariationhead > 1)
             {
-                attackvariationhead = 0;
+                modeattack = false;
+                spriteattack = attacksprite1[1];
             }
+            else
+            {
+                modeattack = true;
+                spriteattack = attacksprite1[0];
+            } 
         }
         
-        if (attackvariationhead > 1)
-        {
-            modeattack = false;
-            spriteattack = attacksprite1[1];
-        }
-        else
-        {
-            modeattack = true;
-            spriteattack = attacksprite1[0];
-        }
 
         attackvariationhead++;
         List<Projectile> llista = new List<Projectile>();
@@ -286,6 +302,7 @@ public class boss : MonoBehaviour
                     if (timers[2] > 0.5)
                     {
                         timers[2] = 0;
+                        movementHead();
                         shothead();
 
                     }
@@ -301,6 +318,7 @@ public class boss : MonoBehaviour
                     if (timers[2] > 0.5)
                     {
                         timers[2] = 0;
+                        movementHead();
                         shothead();
 
                     }

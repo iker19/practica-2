@@ -1,0 +1,69 @@
+{
+  "version": 4,
+  "targets": {
+    "netstandard2.1": {}
+  },
+  "libraries": {},
+  "projectFileDependencyGroups": {
+    "netstandard2.1": []
+  },
+  "packageFolders": {
+    "C:\\Users\\IkerDíazDePablo\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\IkerDíazDePablo\\Practica 2\\Unity.2D.Welcome.csproj",
+      "projectName": "Unity.2D.Welcome",
+      "projectPath": "C:\\Users\\IkerDíazDePablo\\Practica 2\\Unity.2D.Welcome.csproj",
+      "packagesPath": "C:\\Users\\IkerDíazDePablo\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\IkerDíazDePablo\\Practica 2\\Temp\\obj\\Unity.2D.Welcome\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\IkerDíazDePablo\\AppData\\Roaming\\NuGet\\NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "netstandard2.1"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "projectReferences": {}
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "10.0.400"
+    },
+    "frameworks": {
+      "netstandard2.1": {
+        "framework": "netstandard2.1",
+        "targetAlias": "netstandard2.1",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404\\RuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}
