@@ -208768,7 +208768,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6fed4ba0862c1084fb4ded5d0f1a2124, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::boss
-  hp: 100
+  hp: 1000
   speed: 8
   projectilePrefab: {fileID: 3707756144483242616, guid: 76438b04de134714784beafa7b6172cc, type: 3}
   attacksprite1:
